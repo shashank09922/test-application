@@ -1,3 +1,4 @@
+import utils.session
 print('Hello World!')
 
 
@@ -10,3 +11,5 @@ def add(a, b):
 
 
 print(add(3, 4))
+
+print('This is a test file.')
